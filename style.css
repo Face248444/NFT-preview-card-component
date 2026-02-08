@@ -1,0 +1,167 @@
+
+:root
+{
+--Soft_blue: hsl(215, 51%, 70%);
+--Cyan: hsl(178, 100%, 50%);
+--vdark_blue: hsl(217, 54%, 11%);
+--dark_blue: hsl(216, 50%, 16%);
+--vdark: hsl(215, 32%, 27%);
+--White: hsl(0, 0%, 100%);
+}
+
+body
+{
+  background-color: var(--vdark_blue);
+  font-family: "Outfit", serif;
+  font-optical-sizing: auto;
+  font-style: normal;
+}
+.container
+{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.card
+{
+    background-color: var(--dark_blue);
+    width: 300px;
+    height: 550px;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 0 20px 0 var(--vdark_blue);
+}
+
+.image .view
+{
+    position: absolute;
+    width: 70px;
+    opacity: 0;
+    z-index: 4;
+}
+
+.image
+{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    position: relative;
+}
+
+.image::before
+{
+    content: "";
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    background-color: var(--Cyan);
+    z-index: 1;
+    opacity: 0;
+    border-radius: 10px;
+   transition: opacity 0.3s ease-in-out;
+}
+.image:hover::before
+{
+   opacity: 0.5;
+}
+
+.image:hover .view
+{
+    opacity: 1;
+}
+
+.image img
+{
+    width: 300px;
+    border-radius: 10px;
+    transition: 0.2s;
+}
+
+.text h3
+{
+    color: var(--White);
+    transition: all 0.5s ease-in-out;
+}
+
+h3:hover
+{
+    color: var(--Cyan);
+    cursor: pointer;
+}
+
+.text p
+{
+    color: var(--Soft_blue);
+    font-size: 18px;
+    font-weight: 100;
+}
+
+.price
+{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.eth
+{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.price .eth img , .price .eth  p
+{
+    color: var(--Cyan);
+    display: inline-block;
+    margin-left: 10px;
+}
+
+.price .days img , .price .days  p
+{
+    color: var(--Soft_blue);
+    display: inline-block;
+    margin-left: 5px;
+    font-weight: 200;
+}
+
+
+.days img, .days p {
+    display: inline-block;
+    vertical-align: middle;
+}
+
+.creator
+{
+    display: flex;
+    justify-content: start;
+    align-items: center;
+    border-top: 1px solid var(--vdark);
+    padding: 10px;
+    color: var(--Soft_blue);
+    font-weight: 200;
+}
+
+span
+{
+    color: var(--White);
+    transition: all 0.5s ease-in-out;
+}
+
+span:hover
+{
+    color: var(--Cyan);
+    cursor: pointer;
+}
+
+.creator img
+{
+    width: 30px;
+    border: 1px solid var(--White);
+    border-radius: 50%;
+}
+.creator p
+{
+     margin-left: 20px;
+}
